@@ -1,4 +1,4 @@
-package modelo;
+package modelo.pagamento;
 
 public abstract  class FormaPagamento {
 

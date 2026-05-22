@@ -1,4 +1,4 @@
-package modelo;
+package modelo.pagamento;
 //Cartão de Crédito
 //        parcelamento
 //acima de 3 parcelas:
