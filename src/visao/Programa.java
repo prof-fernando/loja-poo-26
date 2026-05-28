@@ -1,5 +1,7 @@
 package visao;
 
+import controle.Banco;
+
 import javax.swing.*;
 import java.awt.*;
 
@@ -23,7 +25,8 @@ public class Programa extends JFrame {
         getContentPane().add(jtfNome);
     }
 
-    public static void main(String[] args) {
+    public static void main(String[] args) throws Exception {
         new Programa().setVisible(true);
+        Banco.conectar();
     }
 }
