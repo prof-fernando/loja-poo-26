@@ -182,4 +182,19 @@ public class Banco {
 
         stmt.close();
     }
+    public static Object[] buscaFrete() throws Exception {
+        Connection con = conectar();
+        Statement stmt = con.createStatement();
+        String sql = "SELECT * FROM frete";
+        ResultSet rs = stmt.executeQuery(sql);
+        Object[] retorno = new Object[10];
+        int indice = 0;
+        while( rs.next() ){
+            Object[] linha = new Object[2];
+            linha[0] = rs.getObject(1);
+            linha[1] = rs.getObject(2);
+            retorno[indice++] = linha;
+        }
+        return retorno;
+    }
 }
